@@ -15,14 +15,14 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
   m_Fog: 1
-  m_FogColor: {r: 0.21, g: 0.4, b: 0.44, a: 1}
+  m_FogColor: {r: 0.24, g: 0.44, b: 0.48, a: 1}
   m_FogMode: 1
   m_FogDensity: 0.01
-  m_LinearFogStart: 26
-  m_LinearFogEnd: 64
-  m_AmbientSkyColor: {r: 0.34, g: 0.52, b: 0.68, a: 1}
-  m_AmbientEquatorColor: {r: 0.22, g: 0.35, b: 0.38, a: 1}
-  m_AmbientGroundColor: {r: 0.1, g: 0.13, b: 0.14, a: 1}
+  m_LinearFogStart: 34
+  m_LinearFogEnd: 78
+  m_AmbientSkyColor: {r: 0.44, g: 0.6, b: 0.74, a: 1}
+  m_AmbientEquatorColor: {r: 0.3, g: 0.44, b: 0.46, a: 1}
+  m_AmbientGroundColor: {r: 0.15, g: 0.18, b: 0.18, a: 1}
   m_AmbientIntensity: 1
   m_AmbientMode: 1
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
@@ -809,8 +809,8 @@ Light:
   m_Enabled: 1
   serializedVersion: 13
   m_Type: 1
-  m_Color: {r: 1, g: 0.74, b: 0.46, a: 1}
-  m_Intensity: 2.7
+  m_Color: {r: 1, g: 0.8, b: 0.56, a: 1}
+  m_Intensity: 3.1
   m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
@@ -819,7 +819,7 @@ Light:
     m_Type: 2
     m_Resolution: -1
     m_CustomResolution: -1
-    m_Strength: 0.8
+    m_Strength: 0.78
     m_Bias: 0.05
     m_NormalBias: 0.4
     m_NearPlane: 0.2
@@ -872,7 +872,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 410087039}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.2098193, y: 0.42625892, z: -0.102335714, w: 0.8739603}
+  m_LocalRotation: {x: 0.24774122, y: 0.4213894, z: -0.12083147, w: 0.8639763}
   m_LocalPosition: {x: 0, y: 3, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1626,7 +1626,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 832575517}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 172515602e62fb746b5d573b38a5fe58, type: 3}
   m_Name: 
