@@ -7,6 +7,8 @@ public class PlayerMovementScript : MonoBehaviour
 {
     private static readonly int IsRunningHash = Animator.StringToHash("isRunning");
     private static readonly int IsWalkingHash = Animator.StringToHash("isWalking");
+    private static readonly int AttackVerticalStateHash = Animator.StringToHash("AttackVertical");
+    private static readonly int AttackHorizontalStateHash = Animator.StringToHash("AttackHorizontal");
 
     [Header("References")]
     [SerializeField] private Transform cameraTransform;
@@ -165,6 +167,7 @@ public class PlayerMovementScript : MonoBehaviour
         targetLayer1Weight = 1f;
         targetLayer2Weight = 0f;
         isAttacking = true;
+        animator.Play(AttackVerticalStateHash, 1, 0f);
     }
 
     private void StartHorizontalAttack()
@@ -172,6 +175,7 @@ public class PlayerMovementScript : MonoBehaviour
         targetLayer1Weight = 0f;
         targetLayer2Weight = 1f;
         isAttacking = true;
+        animator.Play(AttackHorizontalStateHash, 2, 0f);
     }
 
     private void StopAttack()
@@ -199,6 +203,9 @@ public class PlayerMovementScript : MonoBehaviour
 
     public void OnAttackAnimationEnd()
     {
+        if (!isAttacking)
+            return;
+
         isAttacking = false;
         StopAttack();
         OnAttackHit(attackDamage, attackMultiplier);
