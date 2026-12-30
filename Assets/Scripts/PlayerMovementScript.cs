@@ -156,10 +156,10 @@ public class PlayerMovementScript : MonoBehaviour
         {
             StartVerticalAttack();
         }
-        else if (Mouse.current.rightButton.isPressed)
-        {
-            StartHorizontalAttack();
-        }
+        // else if (Mouse.current.rightButton.isPressed)
+        // {
+        //     StartHorizontalAttack();
+        // }
     }
 
     private void StartVerticalAttack()
